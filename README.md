@@ -1,8 +1,8 @@
 ## Olá, eu sou o Kanydian Esteves Canedo 👋
 
-**Desenvolvedor Back-End | Data Analytics | IoT** — Jaraguá do Sul, SC 🇧🇷
+**Desenvolvedor Software | Machine Learning | IoT** — Jaraguá do Sul, SC 🇧🇷
 
-Desenvolvo APIs, dashboards de BI e firmware para dispositivos IoT, com foco em soluções para a indústria têxtil.
+Desenvolvo APIs, dashboards, Modelos de Machine Learning para dispositivos IoT.
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/kanydian-esteves-07b0531a7/)
 
