@@ -38,22 +38,6 @@ Desenvolvo APIs, dashboards de BI e firmware para dispositivos IoT, com foco em 
 ![Shell](https://img.shields.io/badge/shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-%23FF4F00.svg?style=for-the-badge&logo=postman&logoColor=white)
 
-### 📂 Projetos em destaque
-| Projeto | Descrição | Stack |
-|---|---|---|
-| [aura-train-model](https://github.com/kanyesteves/aura-train-model) | Treinamento de modelo para a plataforma Aura | JavaScript |
-| [producao-volatex](https://github.com/kanyesteves/producao-volatex) | Controle de produção têxtil | Python |
-| [volatex_view](https://github.com/kanyesteves/volatex_view) | Painel web de produção | Vue |
-| [fastapi-volatex](https://github.com/kanyesteves/fastapi-volatex) | API de produção | FastAPI |
-| [app_faccao](https://github.com/kanyesteves/app_faccao) | Aplicação para gestão de facção | Vue |
-| [api-dr-sementinhas](https://github.com/kanyesteves/api-dr-sementinhas) / [front-dr-sementinhas](https://github.com/kanyesteves/front-dr-sementinhas) | Sistema completo (API + front-end) | Python + Vue |
-| [acai-villa-sistema](https://github.com/kanyesteves/acai-villa-sistema) | Sistema de gestão para açaíteria | Python |
-| [appQuentinhasTCS](https://github.com/kanyesteves/appQuentinhasTCS) / [appIOSBluetooth](https://github.com/kanyesteves/appIOSBluetooth) | Aplicativos iOS | Swift |
-| [bi-absence-report](https://github.com/kanyesteves/bi-absence-report) | BI de relatório de ausências | Python |
-| [bi-media-de-pre-o-gasolina-brasil](https://github.com/kanyesteves/bi-media-de-pre-o-gasolina-brasil) | Análise do preço médio da gasolina no Brasil | Jupyter |
-| [chatbot-brasileirao-using-webscraping](https://github.com/kanyesteves/chatbot-brasileirao-using-webscraping) | Chatbot do Brasileirão com web scraping | Python |
-| [API-RESTFULL-BIC](https://github.com/kanyesteves/API-RESTFULL-BIC) | API RESTful | Java |
-
 ### 📊 Estatísticas
 ![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=kanyesteves&show_icons=true&theme=tokyonight&hide_border=true)
 ![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=kanyesteves&layout=compact&theme=tokyonight&hide_border=true)
